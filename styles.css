@@ -798,89 +798,117 @@ li + li {
   color: rgba(255, 253, 249, 0.84);
 }
 
-/* ── Closing section redesign ── */
+/* ── Closing section ── */
 .closing-inner {
   position: relative;
   z-index: 1;
   padding: 5rem 0 5.5rem;
+  text-align: center;
 }
 
 .closing-eyebrow {
-  margin-bottom: 0.9rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
   color: var(--gold);
+  margin-bottom: 1.4rem;
 }
 
 .closing-section--cover .closing-title {
-  font-size: clamp(2.4rem, 5vw, 4.2rem);
+  font-size: clamp(2.8rem, 5.5vw, 4.8rem);
   color: var(--white);
-  margin-bottom: 0;
+  margin-bottom: 1.8rem;
+  letter-spacing: -0.02em;
 }
 
-.closing-rule {
-  margin: 1.6rem 0 2rem;
-}
-
-.closing-prose p {
-  color: rgba(255, 253, 249, 0.84);
-  font-size: 1.15rem;
-  line-height: 1.9;
-  max-width: 58ch;
+.closing-lead {
+  max-width: 54ch;
+  margin: 0 auto 2.8rem;
+  color: rgba(255, 253, 249, 0.72);
+  font-size: 0.96rem;
+  line-height: 1.85;
 }
 
 .closing-stages {
   display: grid;
-  gap: 0;
-  margin: 2.4rem 0;
-  border-top: 1px solid rgba(186, 152, 87, 0.22);
+  grid-template-columns: repeat(5, 1fr);
+  border: 1px solid rgba(186, 152, 87, 0.22);
+  border-radius: 14px;
+  overflow: hidden;
+  margin: 0 auto 3rem;
 }
 
 .closing-stage {
   display: flex;
-  align-items: baseline;
-  gap: 1.4rem;
-  padding: 1.1rem 0;
-  border-bottom: 1px solid rgba(186, 152, 87, 0.22);
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 1.4rem 1rem;
+  border-right: 1px solid rgba(186, 152, 87, 0.22);
+}
+
+.closing-stage:last-child {
+  border-right: none;
 }
 
 .stage-num {
-  min-width: 2.4rem;
   color: var(--gold);
-  font-size: 0.78rem;
+  font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.14em;
 }
 
 .stage-label {
-  color: rgba(255, 253, 249, 0.9);
+  color: rgba(255, 253, 249, 0.88);
   font-family: "Fraunces", Georgia, serif;
-  font-size: clamp(1.5rem, 2.8vw, 2.1rem);
-  line-height: 1.1;
-  letter-spacing: -0.02em;
+  font-size: 1.05rem;
+  font-style: italic;
+  line-height: 1.2;
+}
+
+.closing-direction {
+  max-width: 52ch;
+  margin: 0 auto 3rem;
+  color: var(--gold-soft);
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.18rem;
+  font-style: italic;
+  line-height: 1.75;
 }
 
 .closing-contact {
   display: flex;
+  justify-content: center;
   flex-wrap: wrap;
-  gap: 0.8rem;
-  margin-top: 3rem;
-  padding-top: 2rem;
-  border-top: 1px solid rgba(186, 152, 87, 0.22);
+  gap: 2rem;
 }
 
 .closing-contact a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 40px;
-  padding: 0.55rem 1rem;
-  border: 1px solid rgba(186, 152, 87, 0.24);
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.06);
-  color: rgba(255, 253, 249, 0.9);
-  font-size: 0.92rem;
+  color: rgba(255, 253, 249, 0.6);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: color 0.18s;
 }
 
 .closing-contact a:hover {
-  background: rgba(255, 255, 255, 0.12);
+  color: var(--gold-soft);
+}
+
+@media (max-width: 640px) {
+  .closing-stages {
+    grid-template-columns: 1fr;
+  }
+  .closing-stage {
+    border-right: none;
+    border-bottom: 1px solid rgba(186, 152, 87, 0.22);
+  }
+  .closing-stage:last-child {
+    border-bottom: none;
+  }
 }
 
 @media (max-width: 1100px) {
